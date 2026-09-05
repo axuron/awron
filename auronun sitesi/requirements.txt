@@ -1,6 +1,0 @@
-flask
-flask-talisman
-flask-limiter
-python-dotenv
-waitress
-gunicorn
